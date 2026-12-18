@@ -3,7 +3,7 @@
 # Programming 1 · Formative Assignment 1 · Environment, Git and Algorithm
 
 ## Student details	
-Full name	Grace 
+Full name:	Grace Nahbila Tang Chumbon
 
 ## Project overview
 The Personal Budget Tracker is a Python command-line project for recording income and expenses and calculating the remaining balance.
